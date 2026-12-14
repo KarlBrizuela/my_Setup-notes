@@ -8,21 +8,21 @@ Use this table of contents as a quick reference when searching for a specific Ja
 
 | Phase | Topic | Lessons | Documentation |
 |---|---|---:|---|
-| Phase 01 | JavaScript Fundamentals | 01–09 | [Open Phase 01](./Phase-01-JavaScript-Fundamentals/README.md) |
-| Phase 02 | JavaScript Operators | 10–15 | [Open Phase 02](./Phase-02-JavaScript-Operators/README.md) |
-| Phase 03 | Conditions | 16–20 | [Open Phase 03](./Phase-03-JavaScript-Conditions/README.md) |
-| Phase 04 | Loops | 21–25 | [Open Phase 04](./Phase-04-JavaScript-Loops/README.md) |
-| Phase 05 | Functions | 26–34 | [Open Phase 05](./Phase-05-JavaScript-Functions/README.md) |
-| Phase 06 | Arrays | 35–43 | [Open Phase 06](./Phase-06-JavaScript-Arrays/README.md) |
-| Phase 07 | Objects | 44–50 | [Open Phase 07](./Phase-07-JavaScript-Objects/README.md) |
-| Phase 08 | Strings, Numbers & Math | 51–58 | [Open Phase 08](./Phase-08-Strings-Numbers-Math/README.md) |
-| Phase 09 | Dates & Data Types | 59–65 | [Open Phase 09](./Phase-09-Dates-Data-Types/README.md) |
-| Phase 10 | DOM Manipulation | 66–75 | [Open Phase 10](./Phase-10-DOM-Manipulation/README.md) |
-| Phase 11 | Events & Forms | 76–83 | [Open Phase 11](./Phase-11-Events-Forms/README.md) |
-| Phase 12 | Browser APIs & Storage | 84–90 | [Open Phase 12](./Phase-12-Browser-APIs-Storage/README.md) |
-| Phase 13 | JSON, Modules & Errors | 91–97 | [Open Phase 13](./Phase-13-JSON-Modules-Errors/README.md) |
-| Phase 14 | Asynchronous JavaScript | 98–106 | [Open Phase 14](./Phase-14-Asynchronous-JavaScript/README.md) |
-| Phase 15 | Advanced JavaScript & Projects | 107–117 | [Open Phase 15](./Phase-15-Advanced-JavaScript-Projects/README.md) |
+| Phase 01 | JavaScript Fundamentals | 01–09 | [Go to Phase 01](./Phase-01/README.md) |
+| Phase 02 | JavaScript Operators | 10–15 | [Go to Phase 02](./Phase-02/README.md) |
+| Phase 03 | Conditions | 16–20 | [Go to Phase 03](./Phase-03/README.md) |
+| Phase 04 | Loops | 21–25 | [Go to Phase 04](./Phase-04/README.md) |
+| Phase 05 | Functions | 26–34 | [Go to Phase 05](./Phase-05/README.md) |
+| Phase 06 | Arrays | 35–43 | [Go to Phase 06](./Phase-06/README.md) |
+| Phase 07 | Objects | 44–50 | [Go to Phase 07](./Phase-07/README.md) |
+| Phase 08 | Strings, Numbers & Math | 51–58 | [Go to Phase 08](./Phase-08/README.md) |
+| Phase 09 | Dates & Data Types | 59–65 | [Go to Phase 09](./Phase-09/README.md) |
+| Phase 10 | DOM Manipulation | 66–75 | [Go to Phase 10](./Phase-10/README.md) |
+| Phase 11 | Events & Forms | 76–83 | [Go to Phase 11](./Phase-11/README.md) |
+| Phase 12 | Browser APIs & Storage | 84–90 | [Go to Phase 12](./Phase-12/README.md) |
+| Phase 13 | JSON, Modules & Errors | 91–97 | [Go to Phase 13](./Phase-13/README.md) |
+| Phase 14 | Asynchronous JavaScript | 98–106 | [Go to Phase 14](./Phase-14/README.md) |
+| Phase 15 | Advanced JavaScript & Projects | 107–117 | [Go to Phase 15](./Phase-15/README.md) |
 
 ---
 
@@ -42,7 +42,7 @@ Use this table of contents as a quick reference when searching for a specific Ja
 - Lesson 08 – JavaScript Data Types
 - Lesson 09 – JavaScript Type Conversion
 
-[Go to Phase 01 Documentation](./Phase-01-JavaScript-Fundamentals/README.md)
+[Go to Phase 01](./Phase-01/README.md)
 
 ## Phase 02 – JavaScript Operators
 
@@ -55,7 +55,7 @@ Use this table of contents as a quick reference when searching for a specific Ja
 - Lesson 14 – String Operators
 - Lesson 15 – Operator Precedence
 
-[Go to Phase 02 Documentation](./Phase-02-JavaScript-Operators/README.md)
+[Go to Phase 02](./Phase-02/README.md)
 
 ## Phase 03 – Conditions
 
@@ -67,7 +67,7 @@ Use this table of contents as a quick reference when searching for a specific Ja
 - Lesson 19 – Ternary Operator
 - Lesson 20 – Truthy and Falsy Values
 
-[Go to Phase 03 Documentation](./Phase-03-JavaScript-Conditions/README.md)
+[Go to Phase 03](./Phase-03/README.md)
 
 ## Phase 04 – Loops
 
@@ -79,7 +79,7 @@ Use this table of contents as a quick reference when searching for a specific Ja
 - Lesson 24 – Break and Continue
 - Lesson 25 – For In and For Of
 
-[Go to Phase 04 Documentation](./Phase-04-JavaScript-Loops/README.md)
+[Go to Phase 04](./Phase-04/README.md)
 
 ## Phase 05 – Functions
 
@@ -95,7 +95,7 @@ Use this table of contents as a quick reference when searching for a specific Ja
 - Lesson 33 – Scope (Global and Local)
 - Lesson 34 – Hoisting and Closures
 
-[Go to Phase 05 Documentation](./Phase-05-JavaScript-Functions/README.md)
+[Go to Phase 05](./Phase-05/README.md)
 
 ## Phase 06 – Arrays
 
@@ -111,7 +111,7 @@ Use this table of contents as a quick reference when searching for a specific Ja
 - Lesson 42 – `find()`, `some()`, `every()`
 - Lesson 43 – `reduce()`, `sort()`, `slice()`, `splice()`
 
-[Go to Phase 06 Documentation](./Phase-06-JavaScript-Arrays/README.md)
+[Go to Phase 06](./Phase-06/README.md)
 
 ## Phase 07 – Objects
 
@@ -125,7 +125,7 @@ Use this table of contents as a quick reference when searching for a specific Ja
 - Lesson 49 – Destructuring
 - Lesson 50 – Spread and Rest Operators
 
-[Go to Phase 07 Documentation](./Phase-07-JavaScript-Objects/README.md)
+[Go to Phase 07](./Phase-07/README.md)
 
 ## Phase 08 – Strings, Numbers & Math
 
@@ -140,7 +140,7 @@ Use this table of contents as a quick reference when searching for a specific Ja
 - Lesson 57 – Regular Expressions
 - Lesson 58 – String and Number Validation
 
-[Go to Phase 08 Documentation](./Phase-08-Strings-Numbers-Math/README.md)
+[Go to Phase 08](./Phase-08/README.md)
 
 ## Phase 09 – Dates & Data Types
 
@@ -154,7 +154,7 @@ Use this table of contents as a quick reference when searching for a specific Ja
 - Lesson 64 – `typeof` Operator
 - Lesson 65 – Undefined, Null and NaN
 
-[Go to Phase 09 Documentation](./Phase-09-Dates-Data-Types/README.md)
+[Go to Phase 09](./Phase-09/README.md)
 
 ## Phase 10 – DOM Manipulation
 
@@ -171,7 +171,7 @@ Use this table of contents as a quick reference when searching for a specific Ja
 - Lesson 74 – `classList`
 - Lesson 75 – DOM Traversal
 
-[Go to Phase 10 Documentation](./Phase-10-DOM-Manipulation/README.md)
+[Go to Phase 10](./Phase-10/README.md)
 
 ## Phase 11 – Events & Forms
 
@@ -186,7 +186,7 @@ Use this table of contents as a quick reference when searching for a specific Ja
 - Lesson 82 – Form Validation
 - Lesson 83 – Prevent Default
 
-[Go to Phase 11 Documentation](./Phase-11-Events-Forms/README.md)
+[Go to Phase 11](./Phase-11/README.md)
 
 ## Phase 12 – Browser APIs & Storage
 
@@ -200,7 +200,7 @@ Use this table of contents as a quick reference when searching for a specific Ja
 - Lesson 89 – Browser Location and History
 - Lesson 90 – Clipboard and Other Browser APIs
 
-[Go to Phase 12 Documentation](./Phase-12-Browser-APIs-Storage/README.md)
+[Go to Phase 12](./Phase-12/README.md)
 
 ## Phase 13 – JSON, Modules & Errors
 
@@ -214,7 +214,7 @@ Use this table of contents as a quick reference when searching for a specific Ja
 - Lesson 96 – Error Handling (`try/catch`)
 - Lesson 97 – Throwing Custom Errors
 
-[Go to Phase 13 Documentation](./Phase-13-JSON-Modules-Errors/README.md)
+[Go to Phase 13](./Phase-13/README.md)
 
 ## Phase 14 – Asynchronous JavaScript
 
@@ -230,7 +230,7 @@ Use this table of contents as a quick reference when searching for a specific Ja
 - Lesson 105 – Fetch API
 - Lesson 106 – Working with REST APIs
 
-[Go to Phase 14 Documentation](./Phase-14-Asynchronous-JavaScript/README.md)
+[Go to Phase 14](./Phase-14/README.md)
 
 ## Phase 15 – Advanced JavaScript & Projects
 
@@ -248,13 +248,11 @@ Use this table of contents as a quick reference when searching for a specific Ja
 - Lesson 116 – Introduction to Data Structures
 - Lesson 117 – Algorithms and Problem Solving
 
-[Go to Phase 15 Documentation](./Phase-15-Advanced-JavaScript-Projects/README.md)
+[Go to Phase 15](./Phase-15/README.md)
 
 ---
 
 # Quick Code Reference
-
-Use this section kapag alam mo ang code o concept na hinahanap mo pero hindi mo maalala kung saang phase ito matatagpuan.
 
 | Searching for... | Phase | Lesson |
 |---|---|---|
@@ -327,49 +325,35 @@ JavaScript-Roadmap/
 │
 ├── README.md
 │
-├── Phase-01-JavaScript-Fundamentals/
+├── Phase-01/
 │   └── README.md
-│
-├── Phase-02-JavaScript-Operators/
+├── Phase-02/
 │   └── README.md
-│
-├── Phase-03-JavaScript-Conditions/
+├── Phase-03/
 │   └── README.md
-│
-├── Phase-04-JavaScript-Loops/
+├── Phase-04/
 │   └── README.md
-│
-├── Phase-05-JavaScript-Functions/
+├── Phase-05/
 │   └── README.md
-│
-├── Phase-06-JavaScript-Arrays/
+├── Phase-06/
 │   └── README.md
-│
-├── Phase-07-JavaScript-Objects/
+├── Phase-07/
 │   └── README.md
-│
-├── Phase-08-Strings-Numbers-Math/
+├── Phase-08/
 │   └── README.md
-│
-├── Phase-09-Dates-Data-Types/
+├── Phase-09/
 │   └── README.md
-│
-├── Phase-10-DOM-Manipulation/
+├── Phase-10/
 │   └── README.md
-│
-├── Phase-11-Events-Forms/
+├── Phase-11/
 │   └── README.md
-│
-├── Phase-12-Browser-APIs-Storage/
+├── Phase-12/
 │   └── README.md
-│
-├── Phase-13-JSON-Modules-Errors/
+├── Phase-13/
 │   └── README.md
-│
-├── Phase-14-Asynchronous-JavaScript/
+├── Phase-14/
 │   └── README.md
-│
-└── Phase-15-Advanced-JavaScript-Projects/
+└── Phase-15/
     └── README.md
 ```
 
@@ -379,9 +363,9 @@ JavaScript-Roadmap/
 |---|---:|
 | Phases | 15 |
 | Lessons | 117 |
-| Documentation files | 16 |
-| Coverage | JavaScript Fundamentals to Advanced Concepts |
+| README Files | 16 |
+| Coverage | Fundamentals to Advanced JavaScript |
 
 ---
 
-**Purpose of this repository:** A personal JavaScript learning reference containing explanations, syntax, and code examples organized by topic. Use the Master Table of Contents to quickly locate any lesson or concept.
+**Repository Purpose:** A personal JavaScript reference containing explanations, syntax, and code examples organized by topic. Use this Master Table of Contents to quickly locate any lesson or concept.
