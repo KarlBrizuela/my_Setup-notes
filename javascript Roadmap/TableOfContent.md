@@ -8,11 +8,11 @@ Use this table of contents as a quick reference when searching for a specific Ja
 
 | Phase | Topic | Lessons | Documentation |
 |---|---|---:|---|
-| Phase 01 | JavaScript Fundamentals | 01–09 | [Go to Phase 01](./Phase-01/README.md) |
-| Phase 02 | JavaScript Operators | 10–15 | [Go to Phase 02](./Phase-02/README.md) |
-| Phase 03 | Conditions | 16–20 | [Go to Phase 03](./Phase-03/README.md) |
-| Phase 04 | Loops | 21–25 | [Go to Phase 04](./Phase-04/README.md) |
-| Phase 05 | Functions | 26–34 | [Go to Phase 05](./Phase-05/README.md) |
+| Phase 01 | JavaScript Fundamentals | 01–09 | [Go to Phase 01](./javascript_part1/README.md) |
+| Phase 02 | JavaScript Operators | 10–15 | [Go to Phase 02](./javascript_part2/README.md) |
+| Phase 03 | Conditions | 16–20 | [Go to Phase 03](./javascript_part3/README.md) |
+| Phase 04 | Loops | 21–25 | [Go to Phase 04](./javascript_part4/README.md) |
+| Phase 05 | Functions | 26–34 | [Go to Phase 05](./javascript_part5/README.md) |
 | Phase 06 | Arrays | 35–43 | [Go to Phase 06](./Phase-06/README.md) |
 | Phase 07 | Objects | 44–50 | [Go to Phase 07](./Phase-07/README.md) |
 | Phase 08 | Strings, Numbers & Math | 51–58 | [Go to Phase 08](./Phase-08/README.md) |
