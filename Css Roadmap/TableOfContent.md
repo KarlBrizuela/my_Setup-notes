@@ -1,163 +1,181 @@
-# CSS Learning Notes
+# CSS ROADMAP
+### Complete CSS Learning Navigation
 
-**Complete CSS Learning Roadmap**
+Welcome to my CSS Roadmap!
 
-**Coverage:** Phase 1–7  
-**Total Lessons:** 42
+This documentation contains my CSS learning journey, starting from the fundamentals up to professional CSS techniques.
 
----
-
-# Phase Navigation
-
-Click a phase to open its corresponding notes.
-
-| Phase | Topic | Navigation |
-|---|---|---|
-| Phase 1 | CSS Fundamentals | [Open Phase 1](./Phase%201%20-%20CSS%20Fundamentals.md) |
-| Phase 2 | Text, Fonts & Styling | [Open Phase 2](./Phase%202%20-%20Text,%20Fonts%20and%20Styling.md) |
-| Phase 3 | CSS Box Model & Layout | [Open Phase 3](./Phase%203%20-%20CSS%20Box%20Model%20and%20Layout.md) |
-| Phase 4 | Flexbox & Grid | [Open Phase 4](./Phase%204%20-%20Flexbox%20and%20Grid.md) |
-| Phase 5 | Responsive Web Design | [Open Phase 5](./Phase%205%20-%20Responsive%20Web%20Design.md) |
-| Phase 6 | CSS Advanced Styling | [Open Phase 6](./Phase%206%20-%20CSS%20Advanced%20Styling.md) |
-| Phase 7 | Professional CSS Techniques | [Open Phase 7](./Phase%207%20-%20Professional%20CSS%20Techniques.md) |
+All phase files are located inside the same folder, so you can easily navigate between lessons using the links below.
 
 ---
 
-# Complete Lesson Index
+## TABLE OF CONTENTS
+
+### CSS Learning Phases
+
+| Phase | Topic | Description | Navigation |
+|---|---|---|---|
+| 01 | CSS Fundamentals | Introduction to CSS, syntax, selectors, colors, and units. | [Open Phase 1](./phase1.md) |
+| 02 | Text, Fonts & Styling | Typography, text styling, borders, shadows, and visibility. | [Open Phase 2](./phase2.md) |
+| 03 | CSS Box Model & Layout | Understanding spacing, sizing, display, and positioning. | [Open Phase 3](./phase3.md) |
+| 04 | Flexbox & Grid | Learn modern CSS layout systems for arranging elements. | [Open Phase 4](./phase4.md) |
+| 05 | Responsive Web Design | Make websites adapt to different screen sizes and devices. | [Open Phase 5](./phase5.md) |
+| 06 | CSS Advanced Styling | Pseudo-classes, pseudo-elements, transitions, transforms, and animations. | [Open Phase 6](./phase6.md) |
+| 07 | Professional CSS Techniques | Specificity, cascade, overflow, z-index, CSS functions, architecture, and debugging. | [Open Phase 7](./phase7.md) |
+
+---
+
+# PHASE DETAILS
 
 ## Phase 1 – CSS Fundamentals
+**File:** `phase1.md`
 
-**Goal:** Understand the basics of CSS and how to apply styles to HTML elements.
+Topics:
+- What is CSS?
+- Ways to Apply CSS
+- CSS Syntax
+- CSS Selectors
+- CSS Colors and Backgrounds
+- CSS Units
+  - px
+  - %
+  - em
+  - rem
+  - vh
+  - vw
 
-| Lesson | Topic |
-|---|---|
-| 01 | What is CSS? |
-| 02 | Ways to Apply CSS (Inline, Internal, External) |
-| 03 | CSS Syntax |
-| 04 | CSS Selectors |
-| 05 | CSS Colors and Backgrounds |
-| 06 | CSS Units (px, %, em, rem, vh, vw) |
-
-[← Back to Phase Navigation](#phase-navigation)
+[Go to Phase 1 →](./phase1.md)
 
 ---
 
 ## Phase 2 – Text, Fonts & Styling
+**File:** `phase2.md`
 
-**Goal:** Learn how to style text and improve the visual appearance of HTML elements.
+Topics:
+- Font Properties
+- Text Properties
+- Google Fonts
+- Borders and Border Radius
+- Box Shadow and Text Shadow
+- Opacity and Visibility
 
-| Lesson | Topic |
-|---|---|
-| 07 | CSS Font Properties |
-| 08 | CSS Text Properties |
-| 09 | Google Fonts |
-| 10 | CSS Borders and Border Radius |
-| 11 | Box Shadow and Text Shadow |
-| 12 | Opacity and Visibility |
-
-[← Back to Phase Navigation](#phase-navigation)
+[Go to Phase 2 →](./phase2.md)
 
 ---
 
 ## Phase 3 – CSS Box Model & Layout
+**File:** `phase3.md`
 
-**Goal:** Understand how elements occupy space and how to control their layout.
+Topics:
+- Understanding the CSS Box Model
+- Margin
+- Padding
+- Width and Height
+- Display Properties
+- Position Properties
+  - Static
+  - Relative
+  - Absolute
+  - Fixed
+  - Sticky
 
-| Lesson | Topic |
-|---|---|
-| 13 | Understanding the CSS Box Model |
-| 14 | CSS Margin |
-| 15 | CSS Padding |
-| 16 | CSS Width and Height |
-| 17 | CSS Display Properties |
-| 18 | CSS Position Properties |
-
-[← Back to Phase Navigation](#phase-navigation)
+[Go to Phase 3 →](./phase3.md)
 
 ---
 
 ## Phase 4 – Flexbox & Grid
+**File:** `phase4.md`
 
-**Goal:** Learn modern CSS layout systems for creating organized and flexible website layouts.
+Topics:
+- Introduction to Flexbox
+- Flex Direction and Flex Wrap
+- Justify Content and Align Items
+- Flex Grow, Shrink, and Basis
+- Introduction to CSS Grid
+- Grid Columns, Rows, and Gap
 
-| Lesson | Topic |
-|---|---|
-| 19 | Introduction to Flexbox |
-| 20 | Flex Direction and Flex Wrap |
-| 21 | Justify-Content and Align-Items |
-| 22 | Flex Grow, Flex Shrink and Flex Basis |
-| 23 | Introduction to CSS Grid |
-| 24 | Grid Columns, Rows and Gap |
-
-[← Back to Phase Navigation](#phase-navigation)
+[Go to Phase 4 →](./phase4.md)
 
 ---
 
 ## Phase 5 – Responsive Web Design
+**File:** `phase5.md`
 
-**Goal:** Learn how to create websites that adapt to different screen sizes and devices.
+Topics:
+- Introduction to Responsive Web Design
+- Media Queries
+- Mobile-First Approach
+- Responsive Units
+- Responsive Images
+- Responsive Navigation Bar
 
-| Lesson | Topic |
-|---|---|
-| 25 | Introduction to Responsive Web Design |
-| 26 | CSS Media Queries |
-| 27 | Mobile-First Design |
-| 28 | Responsive CSS Units |
-| 29 | Responsive Images |
-| 30 | Responsive Navigation Bar |
-
-[← Back to Phase Navigation](#phase-navigation)
+[Go to Phase 5 →](./phase5.md)
 
 ---
 
 ## Phase 6 – CSS Advanced Styling
+**File:** `phase6.md`
 
-**Goal:** Learn advanced CSS techniques for creating interactive and dynamic user interfaces.
+Topics:
+- CSS Pseudo-Classes
+- CSS Pseudo-Elements
+- CSS Transitions
+- CSS Transforms
+- CSS Animations and Keyframes
+- CSS Variables
 
-| Lesson | Topic |
-|---|---|
-| 31 | CSS Pseudo-Classes |
-| 32 | CSS Pseudo-Elements |
-| 33 | CSS Transitions |
-| 34 | CSS Transforms |
-| 35 | CSS Animations and Keyframes |
-| 36 | CSS Variables (Custom Properties) |
-
-[← Back to Phase Navigation](#phase-navigation)
+[Go to Phase 6 →](./phase6.md)
 
 ---
 
 ## Phase 7 – Professional CSS Techniques
+**File:** `phase7.md`
 
-**Goal:** Learn how to write maintainable, reusable, and organized CSS code.
+Topics:
+- CSS Specificity
+- CSS Inheritance and Cascade
+- Overflow and Z-Index
+- CSS Functions
+  - calc()
+  - min()
+  - max()
+  - clamp()
+- CSS Architecture and Organization
+- CSS Debugging Using Developer Tools
 
-| Lesson | Topic |
+[Go to Phase 7 →](./phase7.md)
+
+---
+
+# QUICK NAVIGATION
+
+Use these links to move between phases without returning to the file explorer.
+
+| Navigation | Link |
 |---|---|
-| 37 | CSS Specificity |
-| 38 | Inheritance and Cascade |
-| 39 | CSS Overflow and Z-Index |
-| 40 | CSS Functions (calc, min, max, clamp) |
-| 41 | CSS Architecture and Organization |
-| 42 | CSS Debugging using DevTools |
-
-[← Back to Phase Navigation](#phase-navigation)
+| Start Learning | [Phase 1](./phase1.md) |
+| Previous Phase | [Phase 1](./phase1.md) |
+| Flexbox and Grid | [Phase 4](./phase4.md) |
+| Responsive Design | [Phase 5](./phase5.md) |
+| Advanced CSS | [Phase 6](./phase6.md) |
+| Final Phase | [Phase 7](./phase7.md) |
 
 ---
 
-# Learning Roadmap Summary
+# LEARNING PROGRESSION
 
-| Phase | Description | Lessons |
-|---|---|---|
-| Phase 1 | CSS Fundamentals | 01–06 |
-| Phase 2 | Text, Fonts & Styling | 07–12 |
-| Phase 3 | CSS Box Model & Layout | 13–18 |
-| Phase 4 | Flexbox & Grid | 19–24 |
-| Phase 5 | Responsive Web Design | 25–30 |
-| Phase 6 | CSS Advanced Styling | 31–36 |
-| Phase 7 | Professional CSS Techniques | 37–42 |
+Follow the phases in order:
 
-**Total: 7 Phases | 42 Lessons**
+1. Learn CSS fundamentals.
+2. Understand text, fonts, and styling.
+3. Master the CSS box model and layout.
+4. Learn Flexbox and Grid.
+5. Build responsive websites.
+6. Explore advanced CSS styling.
+7. Apply professional CSS techniques.
+
+**Goal:** Build a strong CSS foundation and develop the skills needed to create modern, responsive, and well-structured websites.
 
 ---
 
-**End of CSS Learning Roadmap**
+[← Back to the beginning](#css-roadmap)
