@@ -1,4 +1,4 @@
-# CSS Learning Notes – Table of Contents
+# CSS Learning Notes
 
 **Complete CSS Learning Roadmap**
 
@@ -6,6 +6,24 @@
 **Total Lessons:** 42
 
 ---
+
+# Phase Navigation
+
+Click a phase to open its corresponding notes.
+
+| Phase | Topic | Navigation |
+|---|---|---|
+| Phase 1 | CSS Fundamentals | [Open Phase 1](./Phase%201%20-%20CSS%20Fundamentals.md) |
+| Phase 2 | Text, Fonts & Styling | [Open Phase 2](./Phase%202%20-%20Text,%20Fonts%20and%20Styling.md) |
+| Phase 3 | CSS Box Model & Layout | [Open Phase 3](./Phase%203%20-%20CSS%20Box%20Model%20and%20Layout.md) |
+| Phase 4 | Flexbox & Grid | [Open Phase 4](./Phase%204%20-%20Flexbox%20and%20Grid.md) |
+| Phase 5 | Responsive Web Design | [Open Phase 5](./Phase%205%20-%20Responsive%20Web%20Design.md) |
+| Phase 6 | CSS Advanced Styling | [Open Phase 6](./Phase%206%20-%20CSS%20Advanced%20Styling.md) |
+| Phase 7 | Professional CSS Techniques | [Open Phase 7](./Phase%207%20-%20Professional%20CSS%20Techniques.md) |
+
+---
+
+# Complete Lesson Index
 
 ## Phase 1 – CSS Fundamentals
 
@@ -20,6 +38,10 @@
 | 05 | CSS Colors and Backgrounds |
 | 06 | CSS Units (px, %, em, rem, vh, vw) |
 
+[← Back to Phase Navigation](#phase-navigation)
+
+---
+
 ## Phase 2 – Text, Fonts & Styling
 
 **Goal:** Learn how to style text and improve the visual appearance of HTML elements.
@@ -32,6 +54,10 @@
 | 10 | CSS Borders and Border Radius |
 | 11 | Box Shadow and Text Shadow |
 | 12 | Opacity and Visibility |
+
+[← Back to Phase Navigation](#phase-navigation)
+
+---
 
 ## Phase 3 – CSS Box Model & Layout
 
@@ -46,6 +72,10 @@
 | 17 | CSS Display Properties |
 | 18 | CSS Position Properties |
 
+[← Back to Phase Navigation](#phase-navigation)
+
+---
+
 ## Phase 4 – Flexbox & Grid
 
 **Goal:** Learn modern CSS layout systems for creating organized and flexible website layouts.
@@ -58,6 +88,10 @@
 | 22 | Flex Grow, Flex Shrink and Flex Basis |
 | 23 | Introduction to CSS Grid |
 | 24 | Grid Columns, Rows and Gap |
+
+[← Back to Phase Navigation](#phase-navigation)
+
+---
 
 ## Phase 5 – Responsive Web Design
 
@@ -72,6 +106,10 @@
 | 29 | Responsive Images |
 | 30 | Responsive Navigation Bar |
 
+[← Back to Phase Navigation](#phase-navigation)
+
+---
+
 ## Phase 6 – CSS Advanced Styling
 
 **Goal:** Learn advanced CSS techniques for creating interactive and dynamic user interfaces.
@@ -84,6 +122,10 @@
 | 34 | CSS Transforms |
 | 35 | CSS Animations and Keyframes |
 | 36 | CSS Variables (Custom Properties) |
+
+[← Back to Phase Navigation](#phase-navigation)
+
+---
 
 ## Phase 7 – Professional CSS Techniques
 
@@ -98,12 +140,14 @@
 | 41 | CSS Architecture and Organization |
 | 42 | CSS Debugging using DevTools |
 
+[← Back to Phase Navigation](#phase-navigation)
+
 ---
 
-## Learning Roadmap Summary
+# Learning Roadmap Summary
 
 | Phase | Description | Lessons |
-|---|---|---:|
+|---|---|---|
 | Phase 1 | CSS Fundamentals | 01–06 |
 | Phase 2 | Text, Fonts & Styling | 07–12 |
 | Phase 3 | CSS Box Model & Layout | 13–18 |
@@ -113,5 +157,7 @@
 | Phase 7 | Professional CSS Techniques | 37–42 |
 
 **Total: 7 Phases | 42 Lessons**
+
+---
 
 **End of CSS Learning Roadmap**
